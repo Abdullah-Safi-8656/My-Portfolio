@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdullah Safi Portfolio 2025</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/vanilla-tilt@1.7.2/dist/vanilla-tilt.min.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3.2.0/dist/email.min.js"></script>
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<style>
+body {
+  scroll-behavior: smooth;
+  transition: color 0.5s;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-thumb { background-color: #f472b6; border-radius: 10px; }
+::-webkit-scrollbar-track { background-color: #f3f4f6; }
+
+/* Animated Gradient Background */
+body {
+  background: linear-gradient(270deg, #f472b6, #a78bfa, #facc15);
+  background-size: 600% 600%;
+  animation: gradientBG 20s ease infinite;
+  transition: background 1s ease;
+}
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* Neon Shadow */
+.neon-shadow { box-shadow: 0 0 20px #f472b6, 0 0 40px #a78bfa, 0 0 60px #facc15; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.neon-shadow:hover { transform: scale(1.05); box-shadow: 0 0 30px #f472b6, 0 0 60px #a78bfa, 0 0 90px #facc15; }
+
+/* Glassy Navbar */
+.glass-nav { backdrop-filter: blur(12px); background: rgba(255,255,255,0.1); transition: all 0.5s; }
+#overlay { background: rgba(0,0,0,0.5); transition: opacity 0.5s; }
+</style>
+</head>
+<body class="text-gray-100 transition-all duration-700">
+
+<!-- Navbar -->
+<header class="fixed w-full z-50 glass-nav">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-600 drop-shadow-lg">Abdullah Safi</h1>
+    <nav>
+      <ul class="hidden md:flex space-x-6 font-medium text-white">
+        <li><a href="#about" class="hover:text-yellow-200 transition">About</a></li>
+        <li><a href="#projects" class="hover:text-yellow-200 transition">Projects</a></li>
+        <li><a href="#contact" class="hover:text-yellow-200 transition">Contact</a></li>
+      </ul>
+      <button id="menu-btn" class="md:hidden text-white focus:outline-none">
+        <i class='bx bx-menu text-4xl'></i>
+      </button>
+    </nav>
+    <button id="dark-btn" class="ml-4 p-2 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-full hover:scale-110 transition transform">🌙</button>
+  </div>
+</header>
+
+<div id="overlay" class="fixed inset-0 hidden z-40 opacity-0"></div>
+<div id="mobile-menu" class="fixed top-0 right-[-100%] w-3/4 h-full bg-gradient-to-b from-pink-400 via-purple-400 to-yellow-400 z-50 flex flex-col p-8 space-y-6 text-white font-bold transition-all duration-500 shadow-2xl">
+  <a href="#about" class="hover:text-yellow-200 transition">About</a>
+  <a href="#projects" class="hover:text-yellow-200 transition">Projects</a>
+  <a href="#contact" class="hover:text-yellow-200 transition">Contact</a>
+</div>
+
+<!-- Hero Section -->
+<section class="min-h-screen flex flex-col md:flex-row items-center justify-center text-center md:text-left px-6 pt-28 gap-8">
+  <div class="space-y-6">
+    <h2 class="text-5xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-600 drop-shadow-lg animate-pulse">Hi, I'm Abdullah 👋</h2>
+    <p class="text-lg md:text-xl max-w-xl">Full Stack Developer creating stunning web apps with modern gradients, animations, and interactive UI.</p>
+    <div class="flex justify-center md:justify-start gap-4">
+      <a href="#projects" class="px-6 py-3 bg-gradient-to-r from-pink-500 to-purple-600 text-white rounded-2xl shadow-xl hover:scale-105 transition transform animate-gradient neon-shadow">View Work</a>
+      <a href="#contact" class="px-6 py-3 border-2 border-white text-white rounded-2xl hover:bg-white hover:text-purple-600 transition transform shadow-lg neon-shadow">Contact Me</a>
+    </div>
+    <div class="flex justify-center md:justify-start gap-4 mt-4 text-2xl">
+      <a href="https://facebook.com" target="_blank" class="text-blue-600 hover:scale-110 transition transform"><i class='bx bxl-facebook'></i></a>
+      <a href="https://github.com" target="_blank" class="text-black hover:scale-110 transition transform"><i class='bx bxl-github'></i></a>
+      <a href="https://instagram.com" target="_blank" class="text-pink-500 hover:scale-110 transition transform"><i class='bx bxl-instagram'></i></a>
+      <a href="mailto:safiabdullah769@gmail.com" class="text-red-600 hover:scale-110 transition transform"><i class='bx bxl-gmail'></i></a>
+    </div>
+  </div>
+  <div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl neon-shadow hover:shadow-pink-500/50 transition transform animate-pulse">
+    <img src="Me.jpeg" alt="Profile Picture" class="w-full h-full object-cover">
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-20 px-6 max-w-6xl mx-auto">
+  <h3 class="text-4xl font-bold text-center text-white mb-12">About Me</h3>
+  <p class="text-white/90 text-lg md:text-xl text-center">Hi, I'm Abdullah Safi, a passionate Full Stack Developer from Afghanistan. I create modern, responsive, and interactive web applications using TailwindCSS, JS, and more. My projects are designed to impress and perform.</p>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="py-20 px-6">
+  <h3 class="text-4xl font-bold text-center text-pink-600 mb-12">Projects</h3>
+  <div class="flex justify-center gap-4 mb-8 flex-wrap">
+    <button class="filter-btn px-4 py-2 bg-white text-gray-900 rounded-full shadow-lg hover:scale-105 transition" data-category="all">All</button>
+    <button class="filter-btn px-4 py-2 bg-white text-gray-900 rounded-full shadow-lg hover:scale-105 transition" data-category="frontend">Frontend</button>
+    <button class="filter-btn px-4 py-2 bg-white text-gray-900 rounded-full shadow-lg hover:scale-105 transition" data-category="backend">Backend</button>
+    <button class="filter-btn px-4 py-2 bg-white text-gray-900 rounded-full shadow-lg hover:scale-105 transition" data-category="fullstack">Fullstack</button>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="project-grid">
+    <div class="project-card tilt bg-gradient-to-r from-purple-400 via-pink-400 to-yellow-400 p-6 rounded-3xl shadow-2xl hover:scale-105 transition transform neon-shadow" data-category="frontend">
+      <h4 class="text-xl font-bold mb-2 text-white">Amazon Clone</h4>
+      <p class="text-white/90 mb-4">Responsive Amazon clone with login and Firebase backend.</p>
+      <a href="#" class="text-white underline hover:text-yellow-200 transition">View Project</a>
+    </div>
+    <div class="project-card tilt bg-gradient-to-r from-purple-400 via-pink-400 to-yellow-400 p-6 rounded-3xl shadow-2xl hover:scale-105 transition transform neon-shadow" data-category="backend">
+      <h4 class="text-xl font-bold mb-2 text-white">API Server</h4>
+      <p class="text-white/90 mb-4">Node.js API server with MongoDB integration.</p>
+      <a href="#" class="text-white underline hover:text-yellow-200 transition">View Project</a>
+    </div>
+    <div class="project-card tilt bg-gradient-to-r from-purple-400 via-pink-400 to-yellow-400 p-6 rounded-3xl shadow-2xl hover:scale-105 transition transform neon-shadow" data-category="fullstack">
+      <h4 class="text-xl font-bold mb-2 text-white">Portfolio Website</h4>
+      <p class="text-white/90 mb-4">Modern portfolio with smooth animations and dark/light mode toggle.</p>
+      <a href="#" class="text-white underline hover:text-yellow-200 transition">View Project</a>
+    </div>
+
+        <div class="project-card tilt bg-gradient-to-r from-purple-400 via-pink-400 to-yellow-400 p-6 rounded-3xl shadow-2xl hover:scale-105 transition transform neon-shadow" data-category="fullstack">
+      <h4 class="text-xl font-bold mb-2 text-white">Portfolio Website</h4>
+      <p class="text-white/90 mb-4">Modern portfolio with smooth animations and dark/light mode toggle.</p>
+      <a href="#" class="text-white underline hover:text-yellow-200 transition">View Project</a>
+    </div>
+
+        <div class="project-card tilt bg-gradient-to-r from-purple-400 via-pink-400 to-yellow-400 p-6 rounded-3xl shadow-2xl hover:scale-105 transition transform neon-shadow" data-category="fullstack">
+      <h4 class="text-xl font-bold mb-2 text-white">Portfolio Website</h4>
+      <p class="text-white/90 mb-4">Modern portfolio with smooth animations and dark/light mode toggle.</p>
+      <a href="#" class="text-white underline hover:text-yellow-200 transition">View Project</a>
+    </div>
+
+        <div class="project-card tilt bg-gradient-to-r from-purple-400 via-pink-400 to-yellow-400 p-6 rounded-3xl shadow-2xl hover:scale-105 transition transform neon-shadow" data-category="fullstack">
+      <h4 class="text-xl font-bold mb-2 text-white">Portfolio Website</h4>
+      <p class="text-white/90 mb-4">Modern portfolio with smooth animations and dark/light mode toggle.</p>
+      <a href="#" class="text-white underline hover:text-yellow-200 transition">View Project</a>
+    </div>
+
+        <div class="project-card tilt bg-gradient-to-r from-purple-400 via-pink-400 to-yellow-400 p-6 rounded-3xl shadow-2xl hover:scale-105 transition transform neon-shadow" data-category="fullstack">
+      <h4 class="text-xl font-bold mb-2 text-white">Portfolio Website</h4>
+      <p class="text-white/90 mb-4">Modern portfolio with smooth animations and dark/light mode toggle.</p>
+      <a href="#" class="text-white underline hover:text-yellow-200 transition">View Project</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-20 px-6 bg-gradient-to-b from-purple-400 via-pink-400 to-yellow-400 rounded-3xl shadow-2xl neon-shadow">
+  <h3 class="text-4xl font-bold text-center text-white mb-12">Contact Me</h3>
+  <form id="contact-form" class="max-w-3xl mx-auto flex flex-col gap-6">
+    <input type="text" name="name" placeholder="Full Name" required 
+      class="p-4 rounded-xl border-2 border-white/50 focus:border-white focus:ring-2 focus:ring-pink-500 transition duration-300"/>
+    <input type="email" name="email" placeholder="Email" required
+      class="p-4 rounded-xl border-2 border-white/50 focus:border-white focus:ring-2 focus:ring-pink-500 transition duration-300"/>
+    <textarea name="message" rows="5" placeholder="Your Message" required
+      class="p-4 rounded-xl border-2 border-white/50 focus:border-white focus:ring-2 focus:ring-yellow-400 transition duration-300"></textarea>
+    <button type="submit"
+      class="bg-gradient-to-r from-pink-500 to-purple-600 text-white font-bold py-3 px-6 rounded-full shadow-lg hover:scale-105 transition transform neon-shadow">
+      Send Message
+    </button>
+  </form>
+  <p id="status-msg" class="text-center mt-4 text-white font-semibold"></p>
+</section>
+
+<!-- Footer -->
+<footer class="py-8 text-center text-white mt-20">
+  © 2025 Abdullah Safi | All rights reserved
+</footer>
+
+<script>
+// Hamburger toggle
+const menuBtn = document.getElementById("menu-btn");
+const mobileMenu = document.getElementById("mobile-menu");
+const overlay = document.getElementById("overlay");
+menuBtn.addEventListener("click", () => {
+  if (mobileMenu.style.right === "0px") {
+    mobileMenu.style.right = "-100%";
+    overlay.style.display = "none"; overlay.style.opacity = "0";
+  } else {
+    mobileMenu.style.right = "0"; overlay.style.display = "block"; overlay.style.opacity = "1";
+  }
+});
+overlay.addEventListener("click", () => { menuBtn.click(); });
+
+// Gradient Toggle Button
+const darkBtn = document.getElementById("dark-btn");
+const gradients = [
+  "linear-gradient(270deg, #f472b6, #a78bfa, #facc15)",
+  "linear-gradient(270deg, #34d399, #3b82f6, #f43f5e)",
+  "linear-gradient(270deg, #fbbf24, #f97316, #ec4899)"
+];
+let gradientIndex = 0;
+darkBtn.addEventListener("click", () => {
+  gradientIndex = (gradientIndex + 1) % gradients.length;
+  document.body.style.background = gradients[gradientIndex];
+});
+
+// Tilt
+VanillaTilt.init(document.querySelectorAll(".tilt"), { max: 15, speed: 400, glare: true, "max-glare": 0.5 });
+
+// ScrollReveal
+ScrollReveal().reveal(".project-card", { distance: "50px", duration: 1000, interval: 200, origin: "bottom" });
+
+// Project Filter
+const filterBtns = document.querySelectorAll(".filter-btn");
+const projectGrid = document.getElementById("project-grid");
+filterBtns.forEach(btn => {
+  btn.addEventListener("click", () => {
+    const category = btn.dataset.category;
+    projectGrid.querySelectorAll(".project-card").forEach(card => {
+      card.style.display = (category === "all" || card.dataset.category === category) ? "block" : "none";
+    });
+  });
+});
+
+// EmailJS Contact Form
+emailjs.init("YOUR_USER_ID"); // Replace with your EmailJS user ID
+const contactForm = document.getElementById("contact-form");
+const statusMsg = document.getElementById("status-msg");
+contactForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+  emailjs.sendForm('YOUR_SERVICE_ID','YOUR_TEMPLATE_ID', contactForm)
+    .then(() => {
+      statusMsg.textContent = "✅ Message sent successfully!";
+      contactForm.reset();
+      setTimeout(() => { statusMsg.textContent = ""; }, 4000);
+    }, (err) => {
+      statusMsg.textContent = "❌ Error sending message.";
+      console.error(err);
+    });
+});
+</script>
+</body>
+</html>
